@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Portfolio — GOVINDARAJ</title>
+  <style>
+    body{
+      margin:0; font-family: Arial, sans-serif; background:#f9f9f9; color:#333; line-height:1.6; padding:20px;
+    }
+    .container{max-width:800px;margin:0 auto;}
+    header{text-align:center;margin-bottom:40px;}
+    header h1{margin:0;font-size:2.2em;}
+    header p{color:#666;margin-top:5px;}
+    section{margin-bottom:40px;}
+    h2{border-bottom:2px solid #ddd;padding-bottom:5px;margin-bottom:15px;}
+    .project{margin-bottom:20px;}
+    .project h3{margin:0;}
+    .contact p{margin:6px 0;}
+    footer{text-align:center;color:#777;font-size:14px;margin-top:40px;}
+    ul{margin:0;padding-left:18px;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>GOVINDARAJ</h1>
+      <p>Web Designer</p>
+    </header>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Hello! I’m a web designer passionate about creating clean, responsive, and user-friendly websites. I enjoy working with HTML, CSS, and JavaScript, and I’m always learning new tools to improve my skills.</p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <ul>
+        <li>SSLC at Sree Saraswathi Matriculation School, Kallikuppam Chennai — 10th </li>
+        <li>DOTE at Sri Nallalaghu Nadar Polytechnic College, Puzhal Chennai — Diploma (3 years)</li>
+        <li>Dr M.G.R University of Research of Insititue -B.tech CSE(2022-2026)</li>
+      </ul>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>Photoshop</li>
+        <li>MS PowerPoint</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Java</li>
+        <li>Typing</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project">
+        <h3>Portfolio Website</h3>
+        <p>This simple portfolio website presents a clean, single-page design featuring About, Education, Skills, Projects, and Contact sections. It highlights personal skills and work samples while offering an easy way to connect with potential employers or clients.</p>
+      </div>
+      <div class="project">
+        <h3>Advanced Driver Assistance System</h3>
+        <p>Advanced Driver Assistance System (ADAS) enhances vehicle safety by using sensors, cameras, and AI to monitor surroundings, assist driving, prevent collisions, and provide alerts, improving comfort, awareness, and overall driving experience.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact">
+        <p>Email: <a href="mailto:govindaraj17krishnan@gmail.com">govindaraj17krishnan@gmail.com</a></p>
+        <p>Ph.No:7695827870</p>
+        <p>Location: India</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> GOVINDARAJ. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
